@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Embed a Service-Hosted Video</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>How to Embed a Service-Hosted Video</h1>
+        <p>A Step-by-Step Guide for Adding a YouTube Video to Your Website</p>
+    </header>
+
+    <main>
+        <section class="step-card">
+            <h2>Step 1: Find the Share Button</h2>
+            <p>Open the video you want to use on YouTube. Directly below the video player, locate and click the <strong>Share</strong> button.</p>
+            <img class="screenshot" src="screenshots/step1.png" alt="YouTube Share button highlighted">
+        </section>
+        <section class="step-card">
+            <h2>Step 2: Select the Embed Option</h2>
+            <p>In the sharing window that pops up, click on the <strong>Embed</strong> icon on the left side to generate the HTML iframe code.</p>
+            <img class="screenshot" src="screenshots/step2.png" alt="YouTube Embed option selected">
+        </section>
+        <section class="step-card">
+            <h2>Step 3: Copy the Embed Code</h2>
+            <p>You will see an iframe code box. Click the <strong>Copy</strong> button at the bottom right of the code box to copy the HTML snippet to your clipboard.</p>
+            <img class="screenshot" src="screenshots/step3.png" alt="Copy embed code button">
+        </section>
+        <section class="step-card">
+            <h2>Step 4: Paste the Code into Your HTML</h2>
+            <p>Open your website's HTML file in a code editor like VS Code. Paste the copied <code>&lt;iframe&gt;</code> code where you want the video to appear.</p>
+            <img class="screenshot" src="screenshots/step4.png" alt="Pasting iframe code into VS Code">
+        </section>
+        <section class="step-card">
+            <h2>Step 5: Save and Test</h2>
+            <p>Save your HTML file and open it in a web browser to verify that the video loads and plays correctly.</p>
+            <img class="screenshot" src="screenshots/step5.png" alt="Embedded video working in browser">
+        </section>
+        <section class="video-section">
+            <h2>Example Embedded Video</h2>
+            <p>Below is the working example video embedded using the exact steps above.</p>
+            <div class="video-wrapper">
+<iframe src="https://player.bilibili.com/player.html?isOutside=true&aid=116226948863358&bvid=BV1HuwxzFE48&cid=36692822479&p=1" title="Bilibili Example Video" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
